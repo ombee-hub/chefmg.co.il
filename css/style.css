@@ -277,10 +277,6 @@ body.drawer-open { overflow: hidden; }
 .page-hero h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); }
 .page-hero .lead { margin: 14px auto 0; max-width: 680px; color: #efe6e2; font-size: 1.18rem; }
 .page-hero .latin { color: var(--accent-light); font-size: .95rem; display: block; margin-bottom: 12px; }
-.breadcrumbs { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; font-size: .95rem; color: var(--muted-light); margin-bottom: 18px; }
-.breadcrumbs a { color: #efe6e2; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,.35); }
-.breadcrumbs a:hover { color: var(--white); }
-.breadcrumbs span[aria-hidden] { opacity: .6; }
 
 /* Menu detail page */
 .menu-detail { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(36px, 6vw, 80px); align-items: start; }
