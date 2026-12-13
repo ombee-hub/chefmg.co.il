@@ -226,8 +226,6 @@ body.drawer-open { overflow: hidden; }
 .mc-body p { color: var(--muted); font-size: 1rem; margin-bottom: 16px; }
 .mc-more { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border: 2px solid var(--accent); border-radius: 12px; color: var(--accent); font-weight: 700; transition: background .2s, color .2s; }
 .menu-card:hover .mc-more { background: var(--accent); color: var(--white); }
-.mc-more svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; transition: transform .2s; }
-.menu-card:hover .mc-more svg { transform: translateX(-4px); }
 .card-link::after { content: ""; position: absolute; inset: 0; }
 .card-link:focus-visible { outline: none; }
 .menu-card:has(.card-link:focus-visible) { outline: 3px solid var(--accent); outline-offset: 3px; }
